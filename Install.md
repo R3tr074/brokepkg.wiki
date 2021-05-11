@@ -1,0 +1,52 @@
+# Brokepkg installation
+
+> hardest has ever been, the priv esc, now is easy
+
+## Dependencies
+
+The brokepkg use a script to install dependencies(you can see [he here](https://github.com/R3tr074/brokepkg/blob/master/scripts/dependencies.sh)), then making your life a lot simpler
+
+> The script need sudo and bash installed, they are installed by default in most times, but is good warn
+
+```bash
+# Work to debian, fedora, centOS, arch, alpine and others
+root@broke:~# make deps
+```
+
+## Configuration
+
+Similar to dependencies, brokepkg have a script to create your configs(you can see [he here](https://github.com/R3tr074/brokepkg/blob/master/scripts/config.sh)), again making your life most simpler
+
+Answer the questions and ready :D
+
+```bash
+root@broke:~# make config
+▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬
+,d8  b.d88b,
+8888  888888
+'Y888  888Y'
+  'Y88  Y'   // Written by R3tr0
+    'Y'
+▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬
+
+Magic value(ex: br0k3): br0k3
+Magic number(ex: 1111): 1111
+Magic prefix(ex: br0k3): br0k3
+Active debug?(y/n): y
+▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬
+config.h content:
+#define DEBUG
+#define PREFIX "br0k3"
+#define MAGIC_VALUE "br0k3"
+#define MAGIC_NUMBER 1111
+▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬ ▬▬▬▬▬
+[+] Configurate with success
+```
+
+## Building
+
+After setting up your configuration, just run `make` and it should build everything you need!
+
+## Installation
+
+After configure and build brokepkg, to install it's just run: `make install`
