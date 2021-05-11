@@ -2,6 +2,24 @@
 
 > hardest has ever been, the priv esc, now is easy
 
+## Download
+
+You first need download the code, you can do this with git, curl, wget and others  
+Here are some examples:
+
+```bash
+# Traditional method, install with git
+R3tr0@broke:~$ git clone https://github.com/R3tr074/brokepkg
+
+# Now install with tarball
+R3tr0@broke:~$ wget https://github.com/R3tr074/brokepkg/tarball/master -qO brokepkg.tar.gz
+R3tr0@broke:~$ tar xf brokepkg
+
+# And install with zip
+R3tr0@broke:~$ curl https://github.com/R3tr074/brokepkg/archive/master.zip -Lso brokepkg.zip
+R3tr0@broke:~$ unzip brokepkg.zip
+```
+
 ## Dependencies
 
 The brokepkg use a script to install dependencies(you can see [he here](https://github.com/R3tr074/brokepkg/blob/master/scripts/dependencies.sh)), then making your life a lot simpler
