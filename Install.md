@@ -11,11 +11,11 @@ Here are some examples:
 # Traditional method, install with git
 R3tr0@broke:~$ git clone https://github.com/R3tr074/brokepkg
 
-# Now install with tarball
+# Now install with wget as tarball
 R3tr0@broke:~$ wget https://github.com/R3tr074/brokepkg/tarball/master -qO brokepkg.tar.gz
 R3tr0@broke:~$ tar xf brokepkg
 
-# And install with zip
+# And install with curl as zip
 R3tr0@broke:~$ curl https://github.com/R3tr074/brokepkg/archive/master.zip -Lso brokepkg.zip
 R3tr0@broke:~$ unzip brokepkg.zip
 ```
