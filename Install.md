@@ -13,7 +13,7 @@ R3tr0@broke:~$ git clone https://github.com/R3tr074/brokepkg
 
 # Now install with wget as tarball
 R3tr0@broke:~$ wget https://github.com/R3tr074/brokepkg/tarball/master -qO brokepkg.tar.gz
-R3tr0@broke:~$ tar xf brokepkg
+R3tr0@broke:~$ tar xf brokepkg.tar.gz
 
 # And install with curl as zip
 R3tr0@broke:~$ curl https://github.com/R3tr074/brokepkg/archive/master.zip -Lso brokepkg.zip
