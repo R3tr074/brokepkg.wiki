@@ -24,7 +24,7 @@ R3tr0@broke:~$ unzip brokepkg.zip
 
 The brokepkg use a script to install dependencies(you can see [he here](https://github.com/R3tr074/brokepkg/blob/master/scripts/dependencies.sh)), then making your life a lot simpler
 
-> The script need sudo and bash installed, they are installed by default in most times, but is good warn
+> The script just need bash installed, he are installed by default in most times, but is good warn
 
 ```bash
 # Work to debian, fedora, centOS, arch, alpine and others
