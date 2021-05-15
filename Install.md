@@ -29,6 +29,9 @@ The brokepkg use a script to install dependencies(you can see [he here](https://
 ```bash
 # Work to debian, fedora, centOS, arch, alpine and others
 root@broke:~# make deps
+
+# Use without make
+root@broke:~# ./scripts/dependencies.sh
 ```
 
 ## Configuration
