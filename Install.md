@@ -22,21 +22,21 @@ R3tr0@broke:~$ unzip brokepkg.zip
 
 ## Dependencies
 
-The brokepkg use a script to install dependencies(you can see [he here](https://github.com/R3tr074/brokepkg/blob/master/scripts/dependencies.sh)), then making your life a lot simpler
+Brokepkg uses a script to install dependencies (you can see it [here](https://github.com/R3tr074/brokepkg/blob/master/scripts/dependencies.sh)), making your life much simpler.
 
-> The script just need bash installed, he are installed by default in most times, but is good warn
+> The script only requires bash to be installed, it's usually installed by default, but it's good to mention
 
 ```bash
 # Work to debian, fedora, centOS, arch, alpine and others
 root@broke:~# make deps
 
-# Use without make
-root@broke:~# ./scripts/dependencies.sh
+# just call script (same "make deps")
+root@broke:~# bash ./scripts/dependencies.sh
 ```
 
 ## Configuration
 
-Similar to dependencies, brokepkg have a script to create your configs(you can see [he here](https://github.com/R3tr074/brokepkg/blob/master/scripts/config.sh)), again making your life most simpler
+Similar to dependencies, Brokepkg has a script for creating its configurations (you can see it [here](https://github.com/R3tr074/brokepkg/blob/master/scripts/config.sh)), again making your life simpler.
 
 Answer the questions and ready :D
 
@@ -70,4 +70,9 @@ After setting up your configuration, just run `make` and it should build everyth
 
 ## Installation
 
-After configure and build brokepkg, to install it's just run: `make install`
+After configure and build brokepkg, to load, you can run some this:
+
+```bash
+root@broke:~# make install # just call "./scripts/install.sh"
+root@broke:~# insmod brokepkg.ko
+```
