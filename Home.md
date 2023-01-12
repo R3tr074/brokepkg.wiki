@@ -1,1 +1,1 @@
-Welcome to the brokepkg wiki!
+In this wiki you can found material to study about rootkits, technics implemented in brokepkg, install and usage help, and development guide
