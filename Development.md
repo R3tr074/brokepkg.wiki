@@ -2,9 +2,11 @@
 
 ## Environment
 
-It is not recommended to run this code on your machine, as it is not only a ring-0 code, but also malware. First, let's set up a vm for programming, I will use qemu but feel free to use any other virtualization software.
+It is not recommended to run this code on your machine, as it is not only a ring-0 code, but also malware. First, let's set up a vm for programming, I will use qemu and/or virtualbox, but feel free to use any other virtualization software.
 
 > ! DISCLAIMER: [DOCKER NOT IS VIRTUAL MACHINE](https://cloudacademy.com/blog/docker-vs-virtual-machines-differences-you-should-know/#:~:text=VMs%20have%20the%20host%20OS,and%20increases%20the%20boot%20time.)
+
+### Qemu
 
 You can follow a simple tutorial to install qemu dependencies like [this](https://phoenixnap.com/kb/ubuntu-install-kvm)
 
@@ -48,3 +50,8 @@ virsh start brokepkg-guest && virsh console brokepkg-guest
 # mount source in /mnt
 mount brokepkg-source /mnt -t 9p -o trans=virtio # run this in virtual machine
 ```
+
+### VirtualBox
+
+VirtualBox are more user friendly, you can see [here](https://www.how2shout.com/linux/install-ubuntu-20-04-22-04-cloud-image-minimal-on-virtualbox/) how install ubuntu cloud image and [here](https://gist.github.com/estorgio/0c76e29c0439e683caca694f338d4003) how create a shared folder to development.
+
