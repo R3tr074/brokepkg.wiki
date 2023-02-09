@@ -2,7 +2,7 @@
 
 Now that the rootkit is installed, let's see all features and how to use and communicate with them.
 
-> All signals can be found in "include/hooks.h" enum and `MAGIC_HIDE` in "include/config.h"
+> All signals definitions can be found in "include/hooks.h" enum and `MAGIC_HIDE` in "include/config.h"
 
 ## Hide/unhide any process by sending a signal `SIGMODINVIS`:
 
