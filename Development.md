@@ -51,6 +51,8 @@ virsh start brokepkg-guest && virsh console brokepkg-guest
 mount brokepkg-source /mnt -t 9p -o trans=virtio # run this in virtual machine
 ```
 
+> ! If you have network issues, try `dhclient <network interface>` on the vm, to see interface just type `ifconfig`.
+
 ### VirtualBox
 
 VirtualBox are more user friendly, you can see [here](https://www.how2shout.com/linux/install-ubuntu-20-04-22-04-cloud-image-minimal-on-virtualbox/) how install ubuntu cloud image and [here](https://gist.github.com/estorgio/0c76e29c0439e683caca694f338d4003) how create a shared folder to development.
