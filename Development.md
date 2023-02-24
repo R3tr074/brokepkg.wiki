@@ -51,7 +51,7 @@ virsh start brokepkg-guest && virsh console brokepkg-guest
 mount brokepkg-source /mnt -t 9p -o trans=virtio # run this in virtual machine
 ```
 
-> ! If you have network issues, try `dhclient <network interface>` on the vm, to see interface just type `ifconfig`.
+> ! If you have network issues, try `dhclient <network interface>` on the vm, to see interface just type `ip a`.
 
 ### VirtualBox
 
